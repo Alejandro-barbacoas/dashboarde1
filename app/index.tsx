@@ -1,9 +1,12 @@
-import { Text, View } from "react-native";
-import "../global.css"
+import MoreDetails from "@/components/MoreDetails";
+import ProfileDetails from "@/components/ProfileDetails";
+import { View } from "react-native";
+import "../global.css";
 export default function Index() {
   return (
-    <View className="flex-col bg-white w-screen">
-      <Text>Edit app/index.tsx to edit this screen.</Text>
+    <View className="flex justify-center items-start bg-white w-screen h-screen">
+      <ProfileDetails></ProfileDetails>
+      <MoreDetails></MoreDetails>
     </View>
   );
 }
