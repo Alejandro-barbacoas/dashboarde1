@@ -8,21 +8,17 @@ const ProfileDetails = () => {
   return (
     <View className="flex justify-center items-center h-1/2 w-screen">
       <Image
-        source={require('../assets/images/icon.png')}
-        className="w-32 h-32 rounded-full"
+        source={require('../assets/images/fa.jpg')}
+        className="max-h-36 max-w-36 rounded-full"
       />
-      <Image
-        source={require('../assets/images/icon.png')}
-        className="mt-4 w-36 rounded-full"
-      />
-      <CustomText variant="title" value="Alejandro Jimenez"/>
-      <CustomText variant="subtitle" value="Estudiante xd"/>
+      <CustomText variant="title" value="Fernando Alonso"/>
+      <CustomText variant="subtitle" value="Piloto de F1"/>
       
       <View className="flex-row justify-center mt-4 gap-4">
-        <IconButton icon="logo-instagram" pulsar={() => console.log("Instagram")} color="red"></IconButton>
+        <IconButton icon="logo-steam" pulsar={() => console.log("Instagram")} color="darkblue"></IconButton>
         <IconButton icon="logo-whatsapp" pulsar={() => console.log("Whatsapp")} color="green"></IconButton>
-        <IconButton icon="logo-facebook" pulsar={() => console.log("Facebook")} color="blue"></IconButton>
-        <IconButton icon="logo-linkedin" pulsar={() => console.log("Linkedin")} color="lightblue"></IconButton>
+        <IconButton icon="logo-tiktok" pulsar={() => console.log("Facebook")} color="black"></IconButton>
+        <IconButton icon="logo-google" pulsar={() => console.log("Linkedin")} color="darkorange"></IconButton>
       </View>
 
     </View>

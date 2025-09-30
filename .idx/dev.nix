@@ -11,6 +11,13 @@
     # Search for the extensions you want on https://open-vsx.org/ and use "publisher.id"
     extensions = [
       "msjsdiag.vscode-react-native"
+      "bradlc.vscode-tailwindcss"
+      "christian-kohler.path-intellisense"
+      "dsznajder.es7-react-js-snippets"
+      "expo.vscode-expo-tools"
+      "ms-vscode.js-debug"
+      "redhat.vscode-yaml"
+      "Catppuccin.catppuccin-vsc"
     ];
     workspace = {
       # Runs when a workspace is first created with this `dev.nix` file

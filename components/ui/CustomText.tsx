@@ -1,30 +1,26 @@
-
 import React from 'react';
 import { Text } from 'react-native';
 
 interface CustomTextProperties{
-    text:string;
-    variant?: "normal" | "subtitle" | "title";
+    value:string;
+    variant?: "normal" | "title" | "subtitle";
 }
 
-const CustomText = ({text, variant="normal"}:CustomTextProperties) => {
+const CustomText = ({value, variant="normal"}:CustomTextProperties) => {
   return (
-      <Text className={selectVariant(variant)}>
-        {text}
-    </Text>
+      <Text className={selectVariant(variant)}>{value}</Text>
   )
 }
 
 export default CustomText
 
-function selectVariant(variant:string):string{
-  switch (variant) {
-    case "normal":
-      return "font-bold text-black"
-    case "subtitle":
-      return "text-xl font-bold text-gray-500"
+function selectVariant(variante:string){
+  switch (variante) {
     case "title":
       return "text-2xl font-bold text-black"
+    case "subtitle":
+      return "text-xl font-bold text-gray-500"
+    
     default:
       return "text-base font-normal text-gray-700"    
   }

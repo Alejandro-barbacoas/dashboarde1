@@ -1,4 +1,4 @@
-import MoreDetails from "@/components/MoreDetails";
+import MoreDetails from "@/components/Detalles";
 import ProfileDetails from "@/components/ProfileDetails";
 import { View } from "react-native";
 import "../global.css";

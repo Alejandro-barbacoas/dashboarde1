@@ -1,4 +1,3 @@
-
 import Ionicons from '@expo/vector-icons/Ionicons';
 import React from 'react';
 import { Pressable } from 'react-native';
@@ -20,3 +19,5 @@ const IconButton = ({icon, pulsar, enlace, color}: IconButtonProps) => {
 }
 
 export default IconButton
+
+
